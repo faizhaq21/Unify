@@ -1,0 +1,6 @@
+{
+  "name": "Unify",
+  "description": "Üniversite öğrencilerinin akademik, sosyal, burs ve kariyer yolculuklarını tek çatı altında toplayan yapay zeka destekli süper asistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
